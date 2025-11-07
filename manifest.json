@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Bahn Delay Fetcher",
+  "version": "1.0.0",
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "*://*.bahn.de/*",
+    "*://*.zugfinder.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.bahn.de/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
